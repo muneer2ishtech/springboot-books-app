@@ -5,14 +5,14 @@ plugins {
 }
 
 group = "fi.ishtech.practice.springboot"
-version = "3.0.0-jdk21"
+version = "3.1.0-jdk21-SNAPSHOT"
 description = "Books managing application using Spring Boot"
 
 base.archivesName.set("ishtech-springboot-books-app")
 
 // Centralized version declarations
-val ishtechSpringbootBaseJpaVersion = "8.0.0-jdk21"
-val ishtechSpringbootJwtauthVersion = "6.0.0-jdk21"
+val ishtechSpringbootBaseJpaVersion = "8.1.0-jdk21-SNAPSHOT"
+val ishtechSpringbootJwtauthVersion = "6.1.0-jdk21-SNAPSHOT"
 val ishtechValidationsVersion = "1.0.0-jdk21"
 val mapstructVersion = "1.6.3"
 val jjwtVersion = "0.13.0"
