@@ -11,8 +11,8 @@ description = "Books managing application using Spring Boot"
 base.archivesName.set("ishtech-springboot-books-app")
 
 // Centralized version declarations
-val ishtechSpringbootBaseJpaVersion = "8.0.0-jdk17-SNAPSHOT"
-val ishtechSpringbootJwtauthVersion = "6.0.0-jdk17-SNAPSHOT"
+val ishtechSpringbootBaseJpaVersion = "8.0.0-jdk17"
+val ishtechSpringbootJwtauthVersion = "6.0.0-jdk17"
 val ishtechValidationsVersion = "1.0.0-jdk17"
 val mapstructVersion = "1.6.3"
 val jjwtVersion = "0.13.0"
